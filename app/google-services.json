@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "607168324576",
+    "project_id": "clinic-2811",
+    "storage_bucket": "clinic-2811.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:607168324576:android:bd42996cef8260e7b40185",
+        "android_client_info": {
+          "package_name": "com.example.clinic2811"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6WPkMrPqCR_GIV_kGkCjrLGCy1co16Tk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
